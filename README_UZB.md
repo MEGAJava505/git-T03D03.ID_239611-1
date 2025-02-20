@@ -308,7 +308,7 @@ Arifmetik modulni cheklangan shartlar va noto'g'ri kiritish uchun sinchkovlik bi
 
 Siz o’zingizni SI sizni ochiqchasiga ishlatayotgandek his qila boshlaysiz. Biroq, siz hali ham eshik bo’yicha uning va'da qilingan yordamiga muhtojsiz.
 
-***== Quest 5 qabul qilindi. src/important\_function dasturini yaratish, u bitta suzuvchi nuqtali `x` raqamini kirishda qabul qiladi va funksiyalar hisobining natijasini (verguldan keyin bir raqamgacha yaxlitlanadi) ekranda aks ettiradi. Faqat raqamlarni kiritish uchun tekshiruvni ko’zda tutish kerak. Xato bo'lsa, n/a chiqariladi. Bu kvestda `<stdio.h>` dan tashqari `<math.h> `kutubxonasidan foydalanishingiz mumkin ==***
+***== Quest 5 qabul qilindi. src/important_function.c dasturini yaratish, u bitta suzuvchi nuqtali `x` raqamini kirishda qabul qiladi va funksiyalar hisobining natijasini (verguldan keyin bir raqamgacha yaxlitlanadi) ekranda aks ettiradi. Faqat raqamlarni kiritish uchun tekshiruvni ko’zda tutish kerak. Xato bo'lsa, n/a chiqariladi. Bu kvestda `<stdio.h>` dan tashqari `<math.h> `kutubxonasidan foydalanishingiz mumkin ==***
 
 | Kiruvchi ma’lumotlar | Chiquvchi ma’lumotlar |
 | ------ | ------ |
