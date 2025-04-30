@@ -367,4 +367,3 @@ Siz o’zingizni SI sizni ochiqchasiga ishlatayotgandek his qila boshlaysiz. Bir
 Buzib kirish moduli tugallangandan so'ng va siz elektron ochqich uchun mos nuqtani tanlaganingizdan so'ng, eshik nihoyat joyidan qo’zg’alib, ochildi. Faqat keyingi xonaga qadam tashlash qoldi, xolos...
 
 ***LOADING…***
-
