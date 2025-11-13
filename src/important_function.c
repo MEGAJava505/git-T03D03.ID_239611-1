@@ -9,7 +9,7 @@ int main() {
     double x;
     printf("Enter a number for superfunction work: ");
     scanf("%lf", &x);
-    if (x == (int)x) {
+    if (x == (int)x || x == (double)x) {
     printf("Nah, I`d win: %.1lf\n", important_function(x));
     } else {
         printf("n/a\n");
