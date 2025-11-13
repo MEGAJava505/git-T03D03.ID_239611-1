@@ -7,8 +7,8 @@ int main() {
     double res = fun();
   
     // CHANGE THIS IF - AI
-    if (res == 0)
-       printf("OK!");
+    if (res > (double)0)
+       printf("OK!\n");
  
     return 0;
 }
